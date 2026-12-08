@@ -1,9 +1,9 @@
 import pygame
 import math
 import random
-from settings import DEFENDERS
-from sprites import draw_defender_icon
-from bosses import BOSS_SKILLS, boss_title_for_level
+from .settings import DEFENDERS
+from .sprites import draw_defender_icon
+from .bosses import BOSS_SKILLS, boss_title_for_level
 
 
 ENEMY_STATS = {

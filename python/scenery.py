@@ -1,8 +1,8 @@
 import pygame
 import math
 import random
-from sprites import draw_tree, draw_hut, draw_topdown_tree, draw_topdown_hut
-from maps import make_road, point_on_road
+from .sprites import draw_tree, draw_hut, draw_topdown_tree, draw_topdown_hut
+from .maps import make_road, point_on_road
 
 
 def draw_scenery(surface, world, level, time, top_down=False, road=None):

@@ -1,15 +1,15 @@
 import pygame
 import math
 import random
-from settings import WIDTH, HEIGHT, COLORS, DEFENDERS, SHRINE_POS, WORLDS
-from maps import make_road, point_on_road
-from scenery import draw_scenery
-from entities import Enemy, Defender
-from bosses import BOSS_SKILLS, boss_title_for_level, final_boss_for_level
-from waves import generate_wave
-from fx import Effects
-from ui import Button, draw_panel, draw_text
-from sprites import draw_defender_icon, draw_topdown_shrine
+from .settings import WIDTH, HEIGHT, COLORS, DEFENDERS, SHRINE_POS, WORLDS
+from .maps import make_road, point_on_road
+from .scenery import draw_scenery
+from .entities import Enemy, Defender
+from .bosses import BOSS_SKILLS, boss_title_for_level, final_boss_for_level
+from .waves import generate_wave
+from .fx import Effects
+from .ui import Button, draw_panel, draw_text
+from .sprites import draw_defender_icon, draw_topdown_shrine
 
 
 SKIP_DAMAGE_IDLE_SECONDS = 3

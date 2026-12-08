@@ -1,6 +1,6 @@
 import math
 import random
-from settings import WIDTH, HEIGHT
+from .settings import WIDTH, HEIGHT
 
 
 def chaikin(points, iterations=2):

@@ -1,12 +1,12 @@
 import pygame
 import math
 import random
-from settings import WIDTH, HEIGHT, COLORS, DEFENDERS, WORLDS
-from ui import Button, draw_panel, draw_text
-from scenery import draw_scenery
-from maps import make_road
-from sprites import draw_defender_icon, draw_parol
-from battle import Battle
+from .settings import WIDTH, HEIGHT, COLORS, DEFENDERS, WORLDS
+from .ui import Button, draw_panel, draw_text
+from .scenery import draw_scenery
+from .maps import make_road
+from .sprites import draw_defender_icon, draw_parol
+from .battle import Battle
 
 
 def _make_level_road_preview(road, colors):

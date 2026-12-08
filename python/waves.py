@@ -1,5 +1,5 @@
 import random
-from bosses import final_boss_for_level
+from .bosses import final_boss_for_level
 
 
 def generate_wave(level, wave):
